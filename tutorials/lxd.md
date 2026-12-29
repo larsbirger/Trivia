@@ -58,4 +58,3 @@ to start the entire daemon and regain auto start on reboot.
 sudo snap start --enable lxd
 
 ```
-
